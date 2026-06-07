@@ -1,0 +1,5 @@
+engagement_bucket,sessions,purchases,conversion_rate_pct,avg_revenue
+"Power Browser (12+ pages)",12605,2871,22.78,1815.67
+"Medium Engagement (4-7 pages)",4113,917,22.30,1792.43
+"High Engagement (8-12 pages)",5168,1147,22.19,1743.69
+"Low Engagement (1-3 pages)",3114,681,21.87,1849.8
